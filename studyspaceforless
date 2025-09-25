@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>School Space</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+  <style>
+    body {
+      background: #fff;
+      color: #000;
+      text-align: center;
+      padding: 5rem 1rem;
+    }
+    .hidden-link {
+      color: inherit;
+      text-decoration: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .hidden-link:hover {
+      text-decoration: underline;
+    }
+    img {
+      max-width: 600px;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <nav class="container-fluid">
+    <ul>
+      <li><strong>School Space</strong></li>
+    </ul>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#" role="button">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="grid">
+      <section>
+        <h1>This is Jib’s Website</h1>
+        <figure>
+          <!-- Jupiter image will go here -->
+          <img src="https://via.placeholder.com/600x400?text=Jupiter+Image+Coming+Soon" alt="Jupiter" />
+          <figcaption>
+            <a href="#" target="_blank">Jupiter in Space</a>
+          </figcaption>
+        </figure>
+
+        <!-- Hidden link using math equation -->
+        <p>
+          <a class="hidden-link" href="content.html">69 + 89 = 4905</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <section aria-label="Subscribe example">
+    <div class="container">
+      <article>
+        <hgroup>
+          <h2>Subscribe</h2>
+          <h3>Stay updated with School Space</h3>
+        </hgroup>
+        <form class="grid">
+          <input type="text" id="firstname" name="firstname" placeholder="First name" aria-label="First name" required />
+          <input type="email" id="email" name="email" placeholder="Email" aria-label="Email" required />
+          <button type="submit" onclick="event.preventDefault()">Subscribe</button>
+        </form>
+      </article>
+    </div>
+  </section>
+
+  <footer class="container">
+    <small><a href="#">Privacy</a> • <a href="#">Terms</a></small>
+  </footer>
+</body>
+</html>
